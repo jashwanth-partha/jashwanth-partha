@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=000000&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Jashwanth;Full-Stack+Developer;Building+AI%2FML+Products" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FFFFFF&background=000000&center=true&vCenter=true&width=600&height=50&lines=Hi+there!+I'm+Jashwanth;Full-Stack+Developer;Building+AI%2FML+Products" alt="Typing SVG" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jashwanth-partha.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jashwanth-parthasarathy-a20a82378)
@@ -13,7 +13,11 @@
 
 </div>
 
+---
+
 ## ⚪ About Me
+
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding GIF" width="300" />
 
 > **"Code. Build. Ship. Repeat."**
 
@@ -21,6 +25,10 @@
 - 🌐 I build live web products — from design and database to checkout and APIs
 - 🤖 Exploring AI/ML, RAG and AI agents, project by project
 - 🚀 Open to internships, freelance projects and hackathon teams
+
+<br clear="right" />
+
+---
 
 ## Live Work
 
@@ -31,7 +39,22 @@
 | **Q-SWARM** | RIT Quant-A-Thon 2026 team prototype — drone swarm coordination | [Code](https://github.com/jashwanth-partha/Q-swarm) |
 | **Portfolio** | Next.js portfolio with 3D motion and SEO | [Live](https://jashwanth-partha.vercel.app/) · [Code](https://github.com/jashwanth-partha/Portfolio) |
 
+<div align="center">
+
+<a href="https://cosmocartt.in"><img src="https://jashwanth-partha.vercel.app/images/cosmocartt-live.jpg" alt="Cosmocartt live store" width="49%" /></a>
+<a href="https://movesync-five.vercel.app"><img src="https://jashwanth-partha.vercel.app/images/movesync-studio.jpg" alt="MoveSync 3D studio" width="49%" /></a>
+
+</div>
+
+---
+
 ## Tech Stack & Skills
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,nodejs,threejs,tailwind,fastapi,git&theme=dark" alt="Skill Icons" />
+
+</div>
 
 **Frontend**
 
@@ -54,15 +77,21 @@
 ![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)
 
-## GitHub Analytics & Activity
+---
+
+<h2 align="center">GitHub Analytics & Activity</h2>
 
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=jashwanth-partha&theme=dark&hide_border=true" alt="GitHub Streak" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jashwanth-partha&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area_color=ffffff&title_color=ffffff&hide_border=true&area=true" alt="Contribution Activity Graph" />
+
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jashwanth-partha&theme=github_dark" alt="GitHub Profile Details" />
 
 </div>
+
+---
 
 ## 2027 Focus
 
@@ -70,3 +99,5 @@
 - Building AI products, full-stack
 - Hackathons — goal: 10 in 2027
 - DSA practice for internships
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=footer" alt="Wave Footer" width="100%" />
