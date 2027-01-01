@@ -1,79 +1,32 @@
-# Hi, I'm Jashwanth 👋
+# JASHWANTH
 
-🎓 2nd Year Information Technology Student  
-🤖 AI/ML Enthusiast  
-💻 Full-Stack Developer  
-🚀 Building practical software and AI-powered applications
+### Full-Stack Developer · Building AI/ML Products · Chennai
 
----
+[Portfolio](https://jashwanth-partha.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jashwanth-parthasarathy-a20a82378) · [Instagram](https://www.instagram.com/jashwanth_partha) · [Email](mailto:jashwanthpartha123@gmail.com)
 
-## 👨‍💻 About Me
+2nd-year B.Tech IT student at Loyola-ICAM, Chennai. I build live web products and explore AI/ML — from e-commerce systems to 3D browser experiences.
 
-I'm an Information Technology student interested in building practical
-software using Artificial Intelligence, Machine Learning and modern
-web technologies.
+## Live Work
 
-I'm currently learning and building projects in:
+- **Cosmocartt** — live e-commerce store I worked on: design, database, admin, checkout and API integrations. [cosmocartt.in](https://cosmocartt.in)
+- **MoveSync** — interactive 3D browser world with 12 arcade games, hand tracking and AI companions. [Live](https://movesync-five.vercel.app) · [Code](https://github.com/jashwanth-partha/movesync)
+- **Q-SWARM** — RIT Quant-A-Thon 2026 team prototype for autonomous drone swarm coordination. [Code](https://github.com/jashwanth-partha/Q-swarm)
+- **Portfolio** — Next.js portfolio with 3D motion and SEO. [Live](https://jashwanth-partha.vercel.app/) · [Code](https://github.com/jashwanth-partha/Portfolio)
 
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Deep Learning & Neural Networks
-- 🔗 LLMs, RAG & AI Applications
-- 🌐 Full-Stack Web Development
-- 🐍 Python & Backend Development
-- ☕ Java & Object-Oriented Programming
+## Toolkit
 
----
+Python · JavaScript · TypeScript · Java · C · C++ · React · Next.js · Node.js · Three.js · Tailwind CSS · FastAPI · REST APIs · Git
 
-## 🛠️ Technologies
+Exploring: AI/ML · RAG · AI agents
 
-### Languages
-Python • Java • C • C++ • JavaScript
+## Currently
 
-### Web Development
-HTML • CSS • JavaScript • React • Next.js
+- Learning agentic AI and AI/ML basics, project by project
+- Open to internships, freelance projects and hackathon teams
 
-### AI / ML
-NumPy • Pandas • Matplotlib • Scikit-learn
+## 2027 Focus
 
-### Currently Exploring
-PyTorch • Deep Learning • Transformers • LLMs • RAG
-
----
-
-## 🚀 Featured Projects
-
-> Projects will be added here as I build and improve them.
-
----
-
-## 📚 Currently Learning
-
-- Machine Learning
-- Deep Learning
-- Neural Networks
-- Transformers
-- Retrieval-Augmented Generation
-- AI Agents
-- Backend Engineering
-- System Design
-
----
-
-## 🎯 2026 Goals
-
-- Build strong AI/ML projects
-- Build production-oriented full-stack applications
-- Contribute to open source
-- Participate in hackathons and technical competitions
-- Improve software engineering skills
-- Build and document real-world projects
-
----
-
-## 📊 GitHub
-
-I'm actively building, learning and improving.
-
----
-
-### 💡 Building → Learning → Improving
+- Learning agentic AI and AI/ML basics
+- Building AI products, full-stack
+- Hackathons — goal: 10 in 2027
+- DSA practice for internships
