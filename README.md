@@ -2,14 +2,25 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jashwanth--partha.vercel.app-000000?style=for-the-badge)](https://jashwanth-partha.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jashwanth-parthasarathy-a20a82378)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-000000?style=for-the-badge&logo=instagram)](https://www.instagram.com/jashwanth_partha)
-[![Email](https://img.shields.io/badge/Email-Contact-000000?style=for-the-badge&logo=gmail)](mailto:jashwanthpartha123@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=000000&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Jashwanth;Full-Stack+Developer;Building+AI%2FML+Products" alt="Typing SVG" />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jashwanth-partha.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jashwanth-parthasarathy-a20a82378)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jashwanth_partha)
+[![Email](https://img.shields.io/badge/Email-Contact-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jashwanthpartha123@gmail.com)
+
+![Profile Views](https://komarev.com/ghpvc/?username=jashwanth-partha&color=000000&style=for-the-badge)
 
 </div>
 
-2nd-year B.Tech IT student at Loyola-ICAM, Chennai. I build live web products and explore AI/ML — from e-commerce systems to 3D browser experiences.
+## ⚪ About Me
+
+> **"Code. Build. Ship. Repeat."**
+
+- 🎓 2nd-year B.Tech IT student at Loyola-ICAM, Chennai
+- 🌐 I build live web products — from design and database to checkout and APIs
+- 🤖 Exploring AI/ML, RAG and AI agents, project by project
+- 🚀 Open to internships, freelance projects and hackathon teams
 
 ## Live Work
 
@@ -20,25 +31,38 @@
 | **Q-SWARM** | RIT Quant-A-Thon 2026 team prototype — drone swarm coordination | [Code](https://github.com/jashwanth-partha/Q-swarm) |
 | **Portfolio** | Next.js portfolio with 3D motion and SEO | [Live](https://jashwanth-partha.vercel.app/) · [Code](https://github.com/jashwanth-partha/Portfolio) |
 
-## Toolkit
+## Tech Stack & Skills
 
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white)
+**Frontend**
+
 ![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-000000?style=flat-square&logoColor=white)
+
+**Tools**
+
 ![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)
 
-Exploring: **AI/ML · RAG · AI agents**
+## GitHub Analytics & Activity
 
-## Currently
+<div align="center">
 
-- Learning agentic AI and AI/ML basics, project by project
-- Open to internships, freelance projects and hackathon teams
+<img src="https://streak-stats.demolab.com?user=jashwanth-partha&theme=dark&hide_border=true" alt="GitHub Streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jashwanth-partha&theme=github_dark" alt="GitHub Profile Details" />
+
+</div>
 
 ## 2027 Focus
 
