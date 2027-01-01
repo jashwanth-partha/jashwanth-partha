@@ -83,6 +83,12 @@
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jashwanth-partha/jashwanth-partha/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jashwanth-partha/jashwanth-partha/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/jashwanth-partha/jashwanth-partha/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
 <img src="https://streak-stats.demolab.com?user=jashwanth-partha&theme=dark&hide_border=true" alt="GitHub Streak" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=jashwanth-partha&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area_color=ffffff&title_color=ffffff&hide_border=true&area=true" alt="Contribution Activity Graph" />
@@ -100,4 +106,4 @@
 - Hackathons — goal: 10 in 2027
 - DSA practice for internships
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=footer" alt="Wave Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:808080&height=120&section=footer" alt="Wave Footer" width="100%" />
