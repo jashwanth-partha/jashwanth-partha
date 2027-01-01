@@ -1,8 +1,6 @@
+![Jashwanth](banner.png)
+
 <div align="center">
-
-# JASHWANTH
-
-### Full-Stack Developer · Building AI/ML Products · Chennai
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jashwanth--partha.vercel.app-000000?style=for-the-badge)](https://jashwanth-partha.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jashwanth-parthasarathy-a20a82378)
